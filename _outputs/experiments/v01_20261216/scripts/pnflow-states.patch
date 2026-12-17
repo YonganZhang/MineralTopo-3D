@@ -1,0 +1,31 @@
+diff --git a/src/pnm/pnflow/FlowDomain.cpp b/src/pnm/pnflow/FlowDomain.cpp
+--- a/src/pnm/pnflow/FlowDomain.cpp
++++ b/src/pnm/pnflow/FlowDomain.cpp
+@@ -724,0 +725,17 @@
++    if (getenv("P2_STATES")) {
++        ofstream meta("states.tsv",ios::app);
++        meta.precision(17);
++        meta<<dispCycle()<<" "<<Pc_<<" "<<Sw_<<" "<<elemans_.size()-nBSs_<<endl;
++        ofstream raw("states.bin",ios::binary|ios::app);
++        for(size_t i=nBSs_;i<elemans_.size();++i) {
++            auto e=elemans_[i];
++            unsigned char flags=(e->ChModel()->containCOil()?1:0)
++                | (e->isTrappedOil()?2:0)
++                | (e->trappingWatBulk().first>=0?4:0)
++                | (e->trappingWatFilm().first>=0?8:0);
++            double sw=e->saturation();
++            raw.write(reinterpret_cast<const char*>(&flags),1);
++            raw.write(reinterpret_cast<const char*>(&sw),sizeof(sw));
++        }
++    }
++
+diff --git a/src/pnm/pnflow/hypreSolver.cpp b/src/pnm/pnflow/hypreSolver.cpp
+--- a/src/pnm/pnflow/hypreSolver.cpp
++++ b/src/pnm/pnflow/hypreSolver.cpp
+@@ -306,0 +307 @@
++        if (getenv("P2_STATES")) HYPRE_BoomerAMGSetMaxIter(solver,100);
+@@ -315,0 +317,4 @@
++        if (getenv("P2_STATES")) {
++            ofstream its("iterations.tsv",ios::app);
++            its<<static_cast<int>(ff)<<" "<<num_iterations<<endl;
++        }

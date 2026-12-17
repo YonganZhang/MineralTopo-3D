@@ -1,0 +1,11 @@
+Data information:
+
+file name structure: "scan#_datatype_xdim_ydim_zdim.raw
+
+data_type: uint8
+Voxel size: 5.2 um
+
+phase values:
+1: pore space
+2: dolomite
+3: calcite

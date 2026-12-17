@@ -1,0 +1,93 @@
+{
+  "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+  "title": "Pore-Scale Dissolution by CO2 Saturated Brine in a Multi-Mineral Carbonate at Reservoir Conditions: Impact of Physical and Chemical Heterogeneity",
+  "metadata": "https://webservices.bgs.ac.uk/accessions/item/125274",
+  "url": "https://webservices.bgs.ac.uk/accessions/download/125274?fileName=segmented_images.zip",
+  "license": "Open Government Licence v2.0",
+  "acknowledgement": "Imperial College London gratefully acknowledge permission to publish and funding from the Qatar Carbonates and Carbon Storage Research Centre (QCCSRC), provided jointly by Qatar Petroleum, Shell, and Qatar Science & Technology Park. Qatar Petroleum remain copyright owner.",
+  "source_credit": "Contains data supplied by UKRI.",
+  "accession_acknowledgement": "We gratefully acknowledge permission to publish and funding from the Qatar Carbonates and Carbon Storage Research Centre (QCCSRC), provided jointly by Qatar Petroleum, Shell, and Qatar Science & Technology Park. Qatar Petroleum remain copyright owners.",
+  "voxel_um": 5.2,
+  "label_map": {
+    "0": "unassigned in data_info.txt; excluded",
+    "1": "pore",
+    "2": "dolomite",
+    "3": "calcite"
+  },
+  "archive_bytes": 1523108824,
+  "scope": "Four complete scan1 uint8 volumes of 40 time frames. Carbonate dissolution geometry only. No waterflood truth.",
+  "files": [
+    {
+      "member": "AH_seg/scan1_uint8_914_905_834.raw",
+      "shape_zyx": [
+        834,
+        905,
+        914
+      ],
+      "bytes": 689859780,
+      "path": "data/raw/bgs-125274/AH_seg-scan1_uint8_914_905_834.raw",
+      "sha256": "0006c4f5c772659a77dcbd2a9abe50724a32b6731c11a16b4f890cbb3f5f2bed",
+      "zip_crc32": "90721919",
+      "counts": {
+        "0": 155764512,
+        "1": 60298085,
+        "2": 418988730,
+        "3": 54808453
+      }
+    },
+    {
+      "member": "AL_seg/scan1_uint8_909_910_831.raw",
+      "shape_zyx": [
+        831,
+        910,
+        909
+      ],
+      "bytes": 687394890,
+      "path": "data/raw/bgs-125274/AL_seg-scan1_uint8_909_910_831.raw",
+      "sha256": "655c730d5c61650eeb44a394badcbe4301be2588f8fd059097a02c9b6b41d806",
+      "zip_crc32": "d24fece0",
+      "counts": {
+        "0": 162989768,
+        "1": 51714317,
+        "2": 427207890,
+        "3": 45482915
+      }
+    },
+    {
+      "member": "BH_Seg/scan1_uint8_926_916_799.raw",
+      "shape_zyx": [
+        799,
+        916,
+        926
+      ],
+      "bytes": 677724584,
+      "path": "data/raw/bgs-125274/BH_Seg-scan1_uint8_926_916_799.raw",
+      "sha256": "ad0acedab1a61110ab17ee7f3fd446546c9526d1344dfd49191a5b59e43560e2",
+      "zip_crc32": "64bae85c",
+      "counts": {
+        "0": 158736531,
+        "1": 41765306,
+        "2": 439230350,
+        "3": 37992397
+      }
+    },
+    {
+      "member": "BL_seg/scan1_uint8_926_925_854.raw",
+      "shape_zyx": [
+        854,
+        925,
+        926
+      ],
+      "bytes": 731493700,
+      "path": "data/raw/bgs-125274/BL_seg-scan1_uint8_926_925_854.raw",
+      "sha256": "bba9681b1ada408dc6e98ea883ad356ed9cca366d0ca5e84034b124696c33d95",
+      "zip_crc32": "7f69ccf5",
+      "counts": {
+        "0": 169754704,
+        "1": 44650942,
+        "2": 447584721,
+        "3": 69503333
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+********************************************************
+Running Color LBM
+********************************************************
+voxel length = 4.000000 micron
+voxel length = 4.000000 micron
+Read input media...
+Initialize from segmented data: solid=0, NWP=1, WP=2
+Media porosity = 0.217266
+Initialized solid phase -- Converting to Signed Distance function
+Domain set.
+Create ScaLBL_Communicator
+Set up memory efficient layout, 56955 | 56976 | 287496
+Allocating distributions
+Setting up device map and neighbor list
+Component labels: 6
+   label=-3, affinity=0.300000, volume fraction==0.627403
+   label=-4, affinity=-0.300000, volume fraction==0.178391
+   label=-5, affinity=0.000000, volume fraction==0.022808
+   label=-6, affinity=0.000000, volume fraction==0.007278
+   label=-7, affinity=0.000000, volume fraction==0.000271
+   label=-8, affinity=0.000000, volume fraction==0.025700
+Model created
+Initializing distributions
+Initializing phase field
+Affinities - rank 0:
+Main: 0
+Thread 1: 1
+Thread 2: 2
+Thread 3: 3
+Thread 4: 4
+Thread 5: 5
+Thread 6: 6
+Thread 7: 7
+Thread 8: 8
+Affinities - rank 0:
+Main: 0
+********************************************************
+CPU time = 0.010875
+Lattice update rate (per core)= 5.239210 MLUPS
+Lattice update rate (per MPI process)= 5.239210 MLUPS
+   (flatten density field)

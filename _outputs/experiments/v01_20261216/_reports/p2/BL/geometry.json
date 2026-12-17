@@ -1,0 +1,22 @@
+{
+  "sample": "BL",
+  "pores": 664,
+  "throats": 922,
+  "internal": 855,
+  "mapped": 837,
+  "all_pore_voxels": 1252180,
+  "spanning_voxels": 476722,
+  "wall_faces": 534952,
+  "mapped_faces": 104592,
+  "label_counts": {
+    "2": 13110060,
+    "3": 2414976
+  },
+  "mask_sha256": "525e0dccf8e9d132d109c66b2cb6478794d1eab460c0ae0d660bb7be14a59b4f",
+  "network_sha256": {
+    "net_link1.dat": "de85fff3bd42f17167b68863742eee06b026c3c5d82a0b35c1dd43dc520dcf5d",
+    "net_link2.dat": "ca39a8eb6dacf24d78d740d04bc7ebe8d7d569dc06d9e848b6217cdc8fe1537d",
+    "net_node1.dat": "00b5237fe99294440f0eb86bba2cbebe843b605c5a830ba054137f0b430c4195",
+    "net_node2.dat": "018a6333dff664dd064076edc3a2a94ec361a28a5756b0560cc06bfdd7bcf459"
+  }
+}

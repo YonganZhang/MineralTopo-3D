@@ -1,0 +1,608 @@
+{
+  "version": 1,
+  "coordinates": "zero-based half-open native zyx. Solver reads last index as flow direction.",
+  "bgs": {
+    "folds": [
+      {
+        "test": "AH",
+        "refit": [
+          "AL",
+          "BH",
+          "BL"
+        ],
+        "inner": [
+          {
+            "train": [
+              "BH",
+              "BL"
+            ],
+            "validation": "AL"
+          },
+          {
+            "train": [
+              "AL",
+              "BL"
+            ],
+            "validation": "BH"
+          },
+          {
+            "train": [
+              "AL",
+              "BH"
+            ],
+            "validation": "BL"
+          }
+        ]
+      },
+      {
+        "test": "AL",
+        "refit": [
+          "AH",
+          "BH",
+          "BL"
+        ],
+        "inner": [
+          {
+            "train": [
+              "BH",
+              "BL"
+            ],
+            "validation": "AH"
+          },
+          {
+            "train": [
+              "AH",
+              "BL"
+            ],
+            "validation": "BH"
+          },
+          {
+            "train": [
+              "AH",
+              "BH"
+            ],
+            "validation": "BL"
+          }
+        ]
+      },
+      {
+        "test": "BH",
+        "refit": [
+          "AH",
+          "AL",
+          "BL"
+        ],
+        "inner": [
+          {
+            "train": [
+              "AL",
+              "BL"
+            ],
+            "validation": "AH"
+          },
+          {
+            "train": [
+              "AH",
+              "BL"
+            ],
+            "validation": "AL"
+          },
+          {
+            "train": [
+              "AH",
+              "AL"
+            ],
+            "validation": "BL"
+          }
+        ]
+      },
+      {
+        "test": "BL",
+        "refit": [
+          "AH",
+          "AL",
+          "BH"
+        ],
+        "inner": [
+          {
+            "train": [
+              "AL",
+              "BH"
+            ],
+            "validation": "AH"
+          },
+          {
+            "train": [
+              "AH",
+              "BH"
+            ],
+            "validation": "AL"
+          },
+          {
+            "train": [
+              "AH",
+              "AL"
+            ],
+            "validation": "BH"
+          }
+        ]
+      }
+    ],
+    "scope": "Split by core before cropping. Only scan1 central ROI. Inner leave-one-out then refit. Weight each outer test core equally."
+  },
+  "ruhr": {
+    "test_um": [
+      [
+        832,
+        2368
+      ],
+      [
+        832,
+        2368
+      ],
+      [
+        832,
+        2368
+      ]
+    ],
+    "excluded_from_fit_um": [
+      [
+        576,
+        2624
+      ],
+      [
+        576,
+        2624
+      ],
+      [
+        576,
+        2624
+      ]
+    ],
+    "buffer_um": 256,
+    "train_z_um": [
+      768,
+      3200
+    ],
+    "validation_z_um": [
+      0,
+      512
+    ],
+    "scope": "Both resolutions share coordinates. Whole input including context must lie outside exclusion and inside its z band. No cross-resolution fitting on test."
+  },
+  "embargo": "Test labels, proportions, statistics, references, random controls and validation scores cannot enter training, tuning or selection. Test inference gets a pore mask and only the requested slice labels. No other time frames.",
+  "observation": {
+    "axis_native": "z",
+    "positions": "floor((i+1)*N/(k+1)), i=0..k-1, local ROI indices",
+    "indices": {
+      "AH": {
+        "0": [],
+        "1": [
+          128
+        ],
+        "3": [
+          64,
+          128,
+          192
+        ],
+        "5": [
+          42,
+          85,
+          128,
+          170,
+          213
+        ]
+      },
+      "AL": {
+        "0": [],
+        "1": [
+          128
+        ],
+        "3": [
+          64,
+          128,
+          192
+        ],
+        "5": [
+          42,
+          85,
+          128,
+          170,
+          213
+        ]
+      },
+      "BH": {
+        "0": [],
+        "1": [
+          128
+        ],
+        "3": [
+          64,
+          128,
+          192
+        ],
+        "5": [
+          42,
+          85,
+          128,
+          170,
+          213
+        ]
+      },
+      "BL": {
+        "0": [],
+        "1": [
+          128
+        ],
+        "3": [
+          64,
+          128,
+          192
+        ],
+        "5": [
+          42,
+          85,
+          128,
+          170,
+          213
+        ]
+      },
+      "Ruhr4": {
+        "0": [],
+        "1": [
+          192
+        ],
+        "3": [
+          96,
+          192,
+          288
+        ],
+        "5": [
+          64,
+          128,
+          192,
+          256,
+          320
+        ]
+      },
+      "Ruhr8": {
+        "0": [],
+        "1": [
+          96
+        ],
+        "3": [
+          48,
+          96,
+          144
+        ],
+        "5": [
+          32,
+          64,
+          96,
+          128,
+          160
+        ]
+      }
+    }
+  },
+  "samples": {
+    "AH": {
+      "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+      "member": "AH_seg/scan1_uint8_914_905_834.raw",
+      "path": "data/raw/bgs-125274/AH_seg-scan1_uint8_914_905_834.raw",
+      "sha256": "0006c4f5c772659a77dcbd2a9abe50724a32b6731c11a16b4f890cbb3f5f2bed",
+      "shape": [
+        834,
+        905,
+        914
+      ],
+      "roi": [
+        [
+          289,
+          545
+        ],
+        [
+          324,
+          580
+        ],
+        [
+          329,
+          585
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        2,
+        1
+      ],
+      "flow_axis": "y",
+      "voxel_um": 5.2,
+      "exclude": [
+        0
+      ],
+      "pore": [
+        1
+      ],
+      "solid": [
+        2,
+        3
+      ],
+      "theta_deg": [
+        45,
+        120
+      ]
+    },
+    "AL": {
+      "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+      "member": "AL_seg/scan1_uint8_909_910_831.raw",
+      "path": "data/raw/bgs-125274/AL_seg-scan1_uint8_909_910_831.raw",
+      "sha256": "655c730d5c61650eeb44a394badcbe4301be2588f8fd059097a02c9b6b41d806",
+      "shape": [
+        831,
+        910,
+        909
+      ],
+      "roi": [
+        [
+          287,
+          543
+        ],
+        [
+          327,
+          583
+        ],
+        [
+          326,
+          582
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        2,
+        1
+      ],
+      "flow_axis": "y",
+      "voxel_um": 5.2,
+      "exclude": [
+        0
+      ],
+      "pore": [
+        1
+      ],
+      "solid": [
+        2,
+        3
+      ],
+      "theta_deg": [
+        45,
+        120
+      ]
+    },
+    "BH": {
+      "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+      "member": "BH_Seg/scan1_uint8_926_916_799.raw",
+      "path": "data/raw/bgs-125274/BH_Seg-scan1_uint8_926_916_799.raw",
+      "sha256": "ad0acedab1a61110ab17ee7f3fd446546c9526d1344dfd49191a5b59e43560e2",
+      "shape": [
+        799,
+        916,
+        926
+      ],
+      "roi": [
+        [
+          271,
+          527
+        ],
+        [
+          330,
+          586
+        ],
+        [
+          335,
+          591
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        2,
+        1
+      ],
+      "flow_axis": "y",
+      "voxel_um": 5.2,
+      "exclude": [
+        0
+      ],
+      "pore": [
+        1
+      ],
+      "solid": [
+        2,
+        3
+      ],
+      "theta_deg": [
+        45,
+        120
+      ]
+    },
+    "BL": {
+      "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+      "member": "BL_seg/scan1_uint8_926_925_854.raw",
+      "path": "data/raw/bgs-125274/BL_seg-scan1_uint8_926_925_854.raw",
+      "sha256": "bba9681b1ada408dc6e98ea883ad356ed9cca366d0ca5e84034b124696c33d95",
+      "shape": [
+        854,
+        925,
+        926
+      ],
+      "roi": [
+        [
+          299,
+          555
+        ],
+        [
+          334,
+          590
+        ],
+        [
+          335,
+          591
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        2,
+        1
+      ],
+      "flow_axis": "y",
+      "voxel_um": 5.2,
+      "exclude": [
+        0
+      ],
+      "pore": [
+        1
+      ],
+      "solid": [
+        2,
+        3
+      ],
+      "theta_deg": [
+        45,
+        120
+      ]
+    },
+    "Ruhr4": {
+      "doi": "10.18419/DARUS-1435",
+      "member": "subvolume_2x2x2_binned_segmented.rar",
+      "path": "data/ruhr-4um.npy",
+      "sha256": "8543f0acecbf41ed28dd95d43079069107f78dc48ce7bd8eee364a278021ac45",
+      "archive_sha256": "9df8410daf46d5701072fc234158b0168961de7a52da4f312c24c9dd394f3cff",
+      "shape": [
+        800,
+        800,
+        800
+      ],
+      "roi": [
+        [
+          208,
+          592
+        ],
+        [
+          208,
+          592
+        ],
+        [
+          208,
+          592
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        1,
+        2
+      ],
+      "flow_axis": "x",
+      "voxel_um": 4,
+      "exclude": [],
+      "pore": [
+        1,
+        2
+      ],
+      "solid": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "theta_deg": [
+        45,
+        120,
+        45,
+        45,
+        45,
+        45
+      ]
+    },
+    "Ruhr8": {
+      "doi": "10.18419/DARUS-1435",
+      "member": "subvolume_4x4x4_binned_segmented.rar",
+      "path": "data/ruhr-8um.npy",
+      "sha256": "34f78654ce1bed2f2dcf8f368c3410c0a886dd37ec32ecfe0c77b1652ec97876",
+      "archive_sha256": "1dd5d908a264fbbc35139f62c7afe05a1b12d1d462e38e1913da91864795c358",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "roi": [
+        [
+          104,
+          296
+        ],
+        [
+          104,
+          296
+        ],
+        [
+          104,
+          296
+        ]
+      ],
+      "solver_transpose": [
+        0,
+        1,
+        2
+      ],
+      "flow_axis": "x",
+      "voxel_um": 8,
+      "exclude": [],
+      "pore": [
+        1,
+        2
+      ],
+      "solid": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "theta_deg": [
+        45,
+        120,
+        45,
+        45,
+        45,
+        45
+      ]
+    }
+  },
+  "protocol": {
+    "solver_seed": 1081,
+    "permutations": [
+      20261216,
+      20261217,
+      20261218
+    ],
+    "rng": "PCG64 in solver C-order, all solid voxels in ROI, evaluation only",
+    "assignment": "6-neighbor faces to spanning pores, nearest throat seeds within 2.501 voxels. Ignore reservoir links. Unmapped throats and pores 45 deg. Tie in dominant label: lowest code.",
+    "drainage_deg": 45,
+    "hysteresis_deg": 20,
+    "uniform_deg": 45,
+    "amg_maxiter": 100,
+    "limit_Pa": 500000,
+    "steps": [
+      0.02,
+      0.01
+    ],
+    "pressure_grid_Pa": [
+      -500000,
+      500000,
+      1000
+    ],
+    "interpolation": "Linear on common support only, repeated pressure takes last state along cycle. Evaluate cycles separately.",
+    "signal": "Absolute changes vs original. Compare to maximum absolute half-step and repeat change across both inputs, separate endpoint and grid mean absolute error. Strict greater-than."
+  }
+}

@@ -1,0 +1,7 @@
+PASS AH hidden-label invariance for 0/1/3/5 slices
+PASS AL hidden-label invariance for 0/1/3/5 slices
+PASS BH hidden-label invariance for 0/1/3/5 slices
+PASS BL hidden-label invariance for 0/1/3/5 slices
+PASS Ruhr4 hidden-label invariance for 0/1/3/5 slices
+PASS Ruhr8 hidden-label invariance for 0/1/3/5 slices
+PASS outer/inner role and spatial embargo 053ffbd5a378def3f5e0e56a0aeb5ad2baddfdf9db6570a309e1f4f637af7d91

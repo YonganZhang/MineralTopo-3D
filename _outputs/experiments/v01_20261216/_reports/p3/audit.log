@@ -1,0 +1,9 @@
+PASS AH distinct flow inputs 227
+PASS AL distinct flow inputs 696
+PASS BH distinct flow inputs 89
+PASS BL distinct flow inputs 95
+PASS full deletion check Ruhr4 3091 6.952771691715043e-14
+PASS Ruhr4 distinct flow inputs 1091
+PASS full deletion check Ruhr8 1111 6.808442698513772e-14
+PASS Ruhr8 distinct flow inputs 1271
+PASS 6912 draws, 3469 distinct inputs, 30 checkpoints, 288 cells and 144 aggregate rows. Flow verified: True

@@ -1,0 +1,34 @@
+PASS real simultaneous label swaps, re-extraction, k, complete cycles
+PASS deterministic mixed repeat
+mixed_original 0.563599 0.0
+mixed_01 0.542972 0.0
+mixed_02 0.560496 0.0
+mixed_03 0.545522 0.0
+mixed_04 0.553994 0.0
+mixed_05 0.556631 0.0
+mixed_06 0.563651 0.0
+mixed_07 0.560845 0.0
+mixed_08 0.543598 0.0
+mixed_09 0.544188 0.0
+mixed_10 0.554977 0.0
+mixed_11 0.55313 0.0
+mixed_12 0.555053 0.0
+mixed_13 0.562027 0.0
+mixed_14 0.562649 0.0
+mixed_15 0.563996 0.0
+mixed_16 0.554256 0.0
+mixed_17 0.564387 0.0
+mixed_18 0.563634 0.0
+mixed_19 0.559258 0.0
+mixed_20 0.562323 0.0
+mixed_21 0.540985 0.0
+mixed_22 0.547275 0.0
+mixed_23 0.556626 0.0
+mixed_24 0.545619 0.0
+mixed_25 0.535012 0.0
+mixed_26 0.563386 0.0
+mixed_27 0.563628 0.0
+mixed_28 0.542787 0.0
+mixed_29 0.56076 0.0
+mixed_30 0.563436 0.0
+PASS 30 paired repeats at half step

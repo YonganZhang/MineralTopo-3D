@@ -1,0 +1,11 @@
+{
+  "openpnm": "3.6.6",
+  "porespy": "3.3.1",
+  "pnextract_openpnm_G": 8.952840813934605e-15,
+  "pnextract_openpnm_k": 5.828672404905342e-15,
+  "snow_pores": 511,
+  "snow_throats": 1208,
+  "snow_trim": 0,
+  "snow_tube_G": 8.273817932921232e-15,
+  "snow_tube_k": 5.386600216745593e-15
+}

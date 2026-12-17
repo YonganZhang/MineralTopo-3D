@@ -1,0 +1,50 @@
+{
+  "uniform": {
+    "mean": 0.0,
+    "median": 0.0,
+    "minimum": 0.0,
+    "maximum": 0.0,
+    "positive": 0,
+    "negative": 0,
+    "zero": 30
+  },
+  "weak": {
+    "mean": -0.0003541333333333334,
+    "median": 6.5e-06,
+    "minimum": -0.009211,
+    "maximum": 0.009446,
+    "positive": 17,
+    "negative": 10,
+    "zero": 3
+  },
+  "mixed": {
+    "mean": -0.0010564666666666664,
+    "median": 1.5e-06,
+    "minimum": -0.006787,
+    "maximum": 0.004426,
+    "positive": 17,
+    "negative": 13,
+    "zero": 0
+  },
+  "fine": {
+    "mean": -0.0010564666666666664,
+    "median": 1.5e-06,
+    "minimum": -0.006787,
+    "maximum": 0.004426,
+    "positive": 17,
+    "negative": 13,
+    "zero": 0
+  },
+  "max_abs_step_change": 0.0,
+  "max_d_ratio": 1.0243142449601723,
+  "face_range": [
+    8,
+    19
+  ],
+  "voxel_range": [
+    3,
+    6
+  ],
+  "water_max_residual_percent": 2.51e-08,
+  "oil_max_residual_percent": 3.97e-08
+}

@@ -1,0 +1,32 @@
+diff --git a/src/pnm/pnflow/hypreSolver.cpp b/src/pnm/pnflow/hypreSolver.cpp
+index fec3c6d..07ea3c5 100644
+--- a/src/pnm/pnflow/hypreSolver.cpp
++++ b/src/pnm/pnflow/hypreSolver.cpp
+@@ -306 +306,2 @@ double hypreSolver::flowrate(double inletPrs, double outletPrs, const Fluid& flu
+-		HYPRE_BoomerAMGSetTol(solver, TOLERANCE);      /* conv. tolerance */
++		if (ff==WTR && getenv("P15_MAXITER")) HYPRE_BoomerAMGSetMaxIter(solver,atoi(getenv("P15_MAXITER")));
++        HYPRE_BoomerAMGSetTol(solver, TOLERANCE);      /* conv. tolerance */
+@@ -315 +316,15 @@ double hypreSolver::flowrate(double inletPrs, double outletPrs, const Fluid& flu
+-		if (myid == 0 && printError)  {
++		if (ff==WTR && getenv("P15_TRACE")) {
++            ofstream f("amg.tsv", ios::app);
++            f.precision(17);
++            f<<a<<" "<<local_size<<" "<<num_iterations<<" "<<final_res_norm<<endl;
++            if (getenv("P15_MATRIX")) {
++                ofstream mat("edges.tsv",ios::app); mat.precision(17);
++                mat<<"# "<<a<<endl;
++                for (size_t i=nBpPors_;i<elemans_.size();++i) {
++                    auto e=elemans_[i];
++                    if (e->slvrCnct(ff).isPassed())
++                        mat<<e->neib(0)->index()<<" "<<e->neib(1)->index()<<" "<<e->poreToPoreCond(ff)<<"\n";
++                }
++            }
++        }
++        if (myid == 0 && printError)  {
+@@ -667 +682,5 @@ double hypreSolver::getFlowRate(HYPRE_IJVector xxx, const Fluid* fluid, double&
+-	maxError=max(maxError,flowError);
++	if (fluid->ff()==WTR && getenv("P15_TRACE")) {
++        ofstream f("flux.tsv",ios::app); f.precision(17);
++        f<<flowIn<<" "<<flowOut<<" "<<flowError<<endl;
++    }
++    maxError=max(maxError,flowError);

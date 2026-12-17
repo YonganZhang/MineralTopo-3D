@@ -1,0 +1,35 @@
+curl 7.81.0 (x86_64-pc-linux-gnu) libcurl/7.81.0 OpenSSL/3.0.2 zlib/1.2.11 brotli/1.0.9 zstd/1.4.8 libidn2/2.3.2 libpsl/0.21.0 (+libidn2/2.3.2) libssh/0.9.6/openssl/zlib nghttp2/1.43.0 librtmp/2.3 OpenLDAP/2.5.19
+Release-Date: 2022-01-05
+265 --http1.1 --tlsv1.2 --tls-max 1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+265 --http1.1 --tlsv1.3
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+265 --http2 --tlsv1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+265 directory HTTP 000
+305 --http1.1 --tlsv1.2 --tls-max 1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+305 --http1.1 --tlsv1.3
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+305 --http2 --tlsv1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+305 directory HTTP 000
+263 --http1.1 --tlsv1.2 --tls-max 1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+263 --http1.1 --tlsv1.3
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+263 --http2 --tlsv1.2
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+HTTP 000 0 bytes=0
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+263 directory HTTP 000

@@ -1,0 +1,281 @@
+{
+  "mixed_original": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469311,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "3e0520be7b4ce87711146aee210711d0bcb20ed1438a69ec86855f82e59e1f7f"
+  },
+  "mixed_01": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.46931,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "0b310fb6939602bbc35e0572b80d98de44de08ec031ba2d55e29be1919c54c08"
+  },
+  "mixed_02": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.464605,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "74309909623a7cb7f03ea25e3745198f8821080850d38184cb0afd861edd4108"
+  },
+  "mixed_03": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469532,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "eba8f79b82a30ae6397c3dc9e82553a59255289f18db3a558c88e1aea3cfeba8"
+  },
+  "mixed_04": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.466894,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "4856dc6c4a50f6139f127b2e904110844d1c5bb4c3a97613448506255b6e4802"
+  },
+  "mixed_05": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.470403,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "e00cd3abe02601730a0edd15b94b90f56689de72ad20792531f5bd67127b9950"
+  },
+  "mixed_06": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.462659,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "7111a9f5e6b4d678624d688c2e6ed3a8e25934d5460c7a938609b9ff7b906855"
+  },
+  "mixed_07": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.47117,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "ac3ef5d2b00d58d9a89ff00bc06b5d14609ad55d13c99ea3e6f879ba783baba4"
+  },
+  "mixed_08": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469188,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "08a98d816b8d0b2c16abdf98eb65defe503e96570cff6f0851aec397a1b64a47"
+  },
+  "mixed_09": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.471137,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "9a4d8a222b45eaf370a800af11a5de5c16c274e39d4b9ee359a1a50cf1bfbb30"
+  },
+  "mixed_10": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.470802,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "6b497a8863ac37bffef4f69d819942b72a19bad283fd8ef4806585f573b3f1a6"
+  },
+  "mixed_11": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469208,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "6f5de8ef2c537241c85621c176e439d5f0d04a5c7fe91d2a6a7f3301f7a4e524"
+  },
+  "mixed_12": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.466232,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "05b4c59621be0b1b9df4ca300c885a1decc40ed0878d56410b789ace471ccde0"
+  },
+  "mixed_13": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.470238,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "5c240f172195fa67fd54399dffb843a73bfe0693299f96d05f083839ebf94069"
+  },
+  "mixed_14": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.463315,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "4170628dca9bc1eaca8f4aa5434a60b3a503e9377ece876ebc85803c78def7b9"
+  },
+  "mixed_15": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.475844,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "1e8c5ec956a6edf5a695346dd0ceff4d7df8231035ed64cd734f54528d1b3c4f"
+  },
+  "mixed_16": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469729,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "01caabd2e57b0f344b477e70821b770b2e17f92cfdfbc21bb61c05db8e8d4ba2"
+  },
+  "mixed_17": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.464885,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "395dddfe1184244d1b19f38392ddc729a790b807cc330917bf182bbeaae2a31d"
+  },
+  "mixed_18": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.462524,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "2482821d8661e5eaba2076f4dceb36c5cd438ce97b73e821ee85283a3ae728e4"
+  },
+  "mixed_19": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469239,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "ddda3ea01c08584e981fa2fb9272b948f60de60a532d82e328e048071b6fd556"
+  },
+  "mixed_20": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.47071,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "e04d153eb00b574c07a9b8c7f02a3ea663e80bfe107dc4f94b15ae4bab8bbeb0"
+  },
+  "mixed_21": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469241,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "82b11d9419b4e418549c8427b862979e3ff869e55439167269764cce9d93a123"
+  },
+  "mixed_22": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.466674,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "47bdb5e7427a108344818e0d62fac8d0433befdb806e636d877a35d2eef63c56"
+  },
+  "mixed_23": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.465124,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "89db3ef6e17a3f64c4733f734c8a41b051fabfacee3fb9fa15fc79b49ea1ff3f"
+  },
+  "mixed_24": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.473698,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "118ca7b4341b883be9560821c9e619eebe5a090d686eebe8490a40e1fe7306a7"
+  },
+  "mixed_25": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469459,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "fe8fe2527c16e230501506295eb4b0d6b297b142e7b5854975c458b912945588"
+  },
+  "mixed_26": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469312,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "aba119fb25a61b527a8b98dbe8c9c027dbb431b5ac3a11f582de1585be44e846"
+  },
+  "mixed_27": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.470076,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "2c0189b27fa4f9014ceeac1bd78ed857b92cfe7f1267bff10d06d9b4333bece1"
+  },
+  "mixed_28": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469313,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "9b68e4a63e95e3a82b33f19e22c5ae3ea16f91c757852f5d13edcdc2e3706468"
+  },
+  "mixed_29": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469429,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "75b9893b9e02ef49cff5d8a7c277a232d7d55a6917f030948813f7355f07b03e"
+  },
+  "mixed_30": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.469224,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "5f67a3ee19b821736400973ff3538630915e70e3dc1de514514288e2a663105f",
+    "imbibition": "34c9537edb1851fc3faea0be42a555c47575712df128db9d6c82a12d7d1e1056"
+  }
+}

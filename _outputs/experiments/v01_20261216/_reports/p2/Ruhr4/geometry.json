@@ -1,0 +1,26 @@
+{
+  "sample": "Ruhr4",
+  "pores": 1651,
+  "throats": 3091,
+  "internal": 2994,
+  "mapped": 2989,
+  "all_pore_voxels": 3770497,
+  "spanning_voxels": 1610877,
+  "wall_faces": 2059198,
+  "mapped_faces": 714662,
+  "label_counts": {
+    "3": 38507148,
+    "4": 11930879,
+    "5": 990361,
+    "6": 769745,
+    "7": 22505,
+    "8": 631969
+  },
+  "mask_sha256": "2635fb81de5a866bb9c2e05f4241f45effed89090c5e63938d51d17239f6c039",
+  "network_sha256": {
+    "net_link1.dat": "b592f2ad5fbe372ddc72c3bf7e7bcfb93f595cd756be0a02a68248d0b96a7075",
+    "net_link2.dat": "ffca1a98b8da3aa28800ae3bd7fd87f2dc940413ff0286777a744d9dfee88a0b",
+    "net_node1.dat": "3afe1a1f7653cbfa574c1926715fc4f2db3e0c3533ae0a372da55eedcc92603c",
+    "net_node2.dat": "ff5651f07b9e590d484bba4bdf85f5a3adddbaae4b671a56884b39ee4a2aa2ba"
+  }
+}

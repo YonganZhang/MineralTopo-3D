@@ -1,0 +1,22 @@
+{
+  "pores": 1651,
+  "throats": 3091,
+  "percolating_voxels": 1610877,
+  "total_pores": 3770497,
+  "k": 1.307975416808255e-16,
+  "base": {
+    "k_m2": 1.30798e-16,
+    "sw_drain": 0.087044,
+    "oil_final": 0.449511,
+    "plateau_span": 0.0,
+    "kr_o_final": 0.0,
+    "drainage": "6de0553444c1638e97697158a633015e0a04f52d6b79fa806828d2b2cd29cbae",
+    "imbibition": "2269bda91849be90f5a437453693b10324678f5d996c70865f5d6211bcf85bc7"
+  },
+  "coverage": {
+    "active": 726,
+    "options": 1328
+  },
+  "mapped": 2989,
+  "mask_sha": "2635fb81de5a866bb9c2e05f4241f45effed89090c5e63938d51d17239f6c039"
+}

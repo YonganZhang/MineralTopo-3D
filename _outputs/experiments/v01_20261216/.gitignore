@@ -1,0 +1,10 @@
+.work/
+.venv/
+__pycache__/
+data/raw/
+data/*.npy
+# Raw state traces are included in the verified P2 audit archive.
+_reports/p2/*/*_main.csv
+_reports/p2/*/*_repeat.csv
+_reports/p2/*/*_fine.csv
+_reports/p2/*/*_withkr.csv

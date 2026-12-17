@@ -1,0 +1,6 @@
+{'voxel_um': 8, 'side_voxels': 192, 'side_um': 1536, 'start': 104, 'max_pore_label': 1, 'n_components': 3165, 'n_spanning': 0, 'spanning_voxels': np.int64(0)}
+{'voxel_um': 8, 'side_voxels': 192, 'side_um': 1536, 'start': 104, 'max_pore_label': 2, 'n_components': 8892, 'n_spanning': 1, 'spanning_voxels': np.int64(370483)}
+{'voxel_um': 8, 'side_voxels': 400, 'side_um': 3200, 'start': 0, 'max_pore_label': 1, 'n_components': 26711, 'n_spanning': 0, 'spanning_voxels': np.int64(0)}
+{'voxel_um': 8, 'side_voxels': 400, 'side_um': 3200, 'start': 0, 'max_pore_label': 2, 'n_components': 58626, 'n_spanning': 1, 'spanning_voxels': np.int64(2890391)}
+{'voxel_um': 4, 'side_voxels': 384, 'side_um': 1536, 'start': 208, 'max_pore_label': 1, 'n_components': 8343, 'n_spanning': 0, 'spanning_voxels': np.int64(0)}
+{'voxel_um': 4, 'side_voxels': 384, 'side_um': 1536, 'start': 208, 'max_pore_label': 2, 'n_components': 44451, 'n_spanning': 1, 'spanning_voxels': np.int64(1610877)}

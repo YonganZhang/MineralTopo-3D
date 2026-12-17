@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "pores": 8,
+  "throats": 20,
+  "cases": {
+    "uniform": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 5e-06,
+      "oil_final": 0.0,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "6e6ab4dd07ac6312e0a3749e29bd8305232e2f9e2729febb11ac9b1bbc4deac4",
+      "imbibition": "1c20f40106a8dbe0be5cfc09667662b238e0fdb1c1f90fc10ae65ee48102f2a9",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ],
+        "altr": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ]
+      }
+    },
+    "swapped": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 5e-06,
+      "oil_final": 0.0,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "6e6ab4dd07ac6312e0a3749e29bd8305232e2f9e2729febb11ac9b1bbc4deac4",
+      "imbibition": "1c20f40106a8dbe0be5cfc09667662b238e0fdb1c1f90fc10ae65ee48102f2a9",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ],
+        "altr": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ]
+      }
+    },
+    "link8": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 5e-06,
+      "oil_final": 0.030104,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "21ce72362a2422541f6f80622279f6f9de6b481da7140ad85bfafd12f1d848be",
+      "imbibition": "2c1503dbc4699981e5baee3a4d121bbbccf06d6c5148117fc9564afa3b86877b",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            113.33333333,
+            133.33333333
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ],
+        "altr": [
+          [
+            113.33333333,
+            133.33333333
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ]
+      }
+    },
+    "link9": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 5e-06,
+      "oil_final": 0.029419,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "e97a8ed434a824709377805d51156cde1f3d953cfdc5b4cc3b2b1731a23bed00",
+      "imbibition": "659eb33a373209d594a45ecaa4f39cb0f6df1bf33102c1c836e9ec9f0f70cbce",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            113.33333333,
+            133.33333333
+          ]
+        ],
+        "altr": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            113.33333333,
+            133.33333333
+          ]
+        ]
+      }
+    },
+    "imb_only": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 5e-06,
+      "oil_final": 0.030104,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "6e6ab4dd07ac6312e0a3749e29bd8305232e2f9e2729febb11ac9b1bbc4deac4",
+      "imbibition": "955e609fdba5674e478745c7ddaa9e8a3a471ad33ee1f59a47c13cb35238af0e",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            30.0,
+            50.0
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ],
+        "altr": [
+          [
+            113.33333333,
+            133.33333333
+          ],
+          [
+            30.0,
+            50.0
+          ]
+        ]
+      }
+    },
+    "no_hysteresis": {
+      "k_m2": 1.32686e-12,
+      "sw_drain": 0.159798,
+      "oil_final": 0.095159,
+      "plateau_span": 0.0,
+      "kr_o_final": 0.0,
+      "drainage": "53cde40eab76effc17c53f52dcdb618802ab8265b924ca3eb683ced97c2816c5",
+      "imbibition": "59d003bb6c02de96617c0bfe6ea2daaa2866cf72f2265aee4067c772aa2c73ce",
+      "observed_rec_adv_deg_8_9": {
+        "init": [
+          [
+            45.0,
+            45.0
+          ],
+          [
+            45.0,
+            45.0
+          ]
+        ],
+        "altr": [
+          [
+            45.0,
+            45.0
+          ],
+          [
+            45.0,
+            45.0
+          ]
+        ]
+      }
+    }
+  }
+}

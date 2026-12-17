@@ -1,0 +1,68 @@
+[
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-265/Berea%20Unaltered%3A%20water-wet/Berea_Unaltered_waterflooding_segmented/Berea_Unaltered_waterflooding_segmented.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-265/Berea%20Altered%3A%20mixed-wet/Berea_Altered_waterflooding_segmented/Berea_Altered_waterflooding_segmented.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-305/Mt%20Simon%20sandstone/Mt%20Simon%20Data%20with%20Mineral%20Map/MtSimon_mineral.raw",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.02_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.06_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.24_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.50_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.80_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.90_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  },
+  {
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw1_seg.am",
+    "http_and_bytes": "000 0",
+    "exit": 35,
+    "stderr": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading"
+  }
+]

@@ -1,0 +1,5 @@
+PASS split 053ffbd5a378def3f5e0e56a0aeb5ad2baddfdf9db6570a309e1f4f637af7d91 runs 234 states 33518
+PASS repeat 54 comparisons 7056 points
+PASS withkr 54 comparisons 7056 points
+PASS uniform_original 18 comparisons 2367 points
+PASS unrounded pressure and Sw, per-element fingerprints, grid support and archived traces

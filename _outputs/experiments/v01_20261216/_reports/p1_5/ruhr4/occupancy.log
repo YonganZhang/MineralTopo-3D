@@ -1,0 +1,2 @@
+PASS 63 input vectors, identical full Pc-Sw traces with kr and RI disabled
+Water flux imbalance >10% with kr enabled: 0

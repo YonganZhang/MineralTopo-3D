@@ -1,0 +1,22 @@
+{
+  "sample": "AH",
+  "pores": 2451,
+  "throats": 4938,
+  "internal": 4701,
+  "mapped": 4666,
+  "all_pore_voxels": 1926479,
+  "spanning_voxels": 1376820,
+  "wall_faces": 1844827,
+  "mapped_faces": 634186,
+  "label_counts": {
+    "2": 13887158,
+    "3": 963579
+  },
+  "mask_sha256": "d7f6f4a16b9b22b3b3699c8f655c50a63618965ed787f54022e2d932ba7dc49c",
+  "network_sha256": {
+    "net_link1.dat": "6423fa6494532f4f9762882af473a311bf9147ad0a31f7b034bd8baf6bef3ee6",
+    "net_link2.dat": "6a7673e4221832a815a41b6aa6947e666947683b3e7553a3675591ce48ad94ad",
+    "net_node1.dat": "b68570d853b2ac78c9ef9ead80eeb95590aa53a6226a097b2b4418cecac89a22",
+    "net_node2.dat": "2be60d31c63bcd0290afa262bc66d8c4497df27a8b091ad204f5fce949e70f9a"
+  }
+}

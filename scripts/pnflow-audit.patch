@@ -1,0 +1,45 @@
+diff --git a/src/pnm/pnflow/FlowDomain.cpp b/src/pnm/pnflow/FlowDomain.cpp
+index bfdfa08..ea13134 100644
+--- a/src/pnm/pnflow/FlowDomain.cpp
++++ b/src/pnm/pnflow/FlowDomain.cpp
+@@ -519 +519,9 @@ void FlowDomain::SolveSinglePhaseFlow(InputData& input)  {
+-	hypreSolver slvr(elemans_, krInletBoundary_, krOutletBoundary_, nBSs_, nBpPors_, debugLevel, title_ + "_mat_init", writeSlvMatrixAsMatlab_);
++	if (getenv("P1_AUDIT")) {
++        ofstream f("single.tsv");
++        f.precision(17);
++        for (size_t i=nBpPors_; i<elemans_.size(); ++i) {
++            auto e=elemans_[i];
++            f << i-nBpPors_+1 << " " << e->neib(0)->index() << " " << e->neib(1)->index() << " " << e->poreToPoreCond(WTR) << endl;
++        }
++    }
++    hypreSolver slvr(elemans_, krInletBoundary_, krOutletBoundary_, nBSs_, nBpPors_, debugLevel, title_ + "_mat_init", writeSlvMatrixAsMatlab_);
+@@ -525 +533,8 @@ void FlowDomain::SolveSinglePhaseFlow(InputData& input)  {
+-	if(useAvrPrsAsBdr_)  {
++	if(getenv("P1_AUDIT")) {
++        ofstream f("bound.tsv");
++        f.precision(17);
++        f << box_.x << " " << box_.y << " " << box_.z << " " << singlePhaseWaterQ_ << " " << water_.viscosity() << " " << inletSolverPrs_ << " " << outletSolverPrs_ << " " << solverBoxStart_ << " " << solverBoxEnd_ << endl;
++        for(auto p:krInletBoundary_) f<<"in "<<p->index()<<endl;
++        for(auto p:krOutletBoundary_) f<<"out "<<p->index()<<endl;
++    }
++    if(useAvrPrsAsBdr_)  {
+diff --git a/src/pnm/pnflow/InOutCNM.cpp b/src/pnm/pnflow/InOutCNM.cpp
+index 1ab03e1..243b843 100644
+--- a/src/pnm/pnflow/InOutCNM.cpp
++++ b/src/pnm/pnflow/InOutCNM.cpp
+@@ -162 +162 @@ void FlowDomain::initNetworkOld(InputData& input)  {
+-					bool inSlvrBox(nod.x >= box_.x*solverBoxStart_ &&  nod.x <=  box_.x*solverBoxEnd_ && iP>=nBSs_);
++					bool inSlvrBox(nod.x >= box_.x*solverBoxStart_ &&  nod.x <=  box_.x*solverBoxEnd_); // physical pore IDs start at 1, reservoirs are stored separately
+diff --git a/src/pnm/pnflow/polygon/readSetCAs.h b/src/pnm/pnflow/polygon/readSetCAs.h
+index 71fe6c6..f4830e9 100644
+--- a/src/pnm/pnflow/polygon/readSetCAs.h
++++ b/src/pnm/pnflow/polygon/readSetCAs.h
+@@ -46,0 +47,8 @@ void readSetCAs(istringstream& data, const vector<Elem*>& elemans, int nBpPors,
++        if (getenv("P1_AUDIT")) {
++            ofstream f(fnam+".audit");
++            f.precision(17);
++            for(int i=nBpPors; i<len(elemans); ++i) {
++                auto e=dynamic_cast<VoidElem*>(elemans[i]->ChModel());
++                if (e) f<<i-nBpPors+1<<" "<<e->conAngleRec()<<" "<<e->conAngleAdv()<<endl;
++            }
++        }

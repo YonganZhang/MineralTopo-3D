@@ -1,0 +1,366 @@
+[
+  {
+    "doi": "10.18419/DARUS-1435",
+    "metadata": "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/DARUS-1435",
+    "license": "CC BY 4.0",
+    "version": "1.0",
+    "label_map": {
+      "1": "clean pore",
+      "2": "soiled pore",
+      "3": "quartz",
+      "4": "sericite",
+      "5": "albite",
+      "6": "orthoclase",
+      "7": "pyrite",
+      "8": "high angle quartz grain boundaries"
+    },
+    "files": [
+      {
+        "filename": "segmented_legend.pdf",
+        "path": "data/raw/60027",
+        "url": "https://darus.uni-stuttgart.de/api/access/datafile/60027",
+        "bytes": 591140,
+        "sha256": "5d768af4b0571974f62b3dadd51fc25596bf4b82653803396a9f182d1d29ae0a",
+        "publisher_checksum": {
+          "type": "MD5",
+          "value": "d62f02768d4c2b2b7adeba363c3cfc6b"
+        },
+        "verified": true
+      },
+      {
+        "filename": "subvolume_2x2x2_binned_segmented.rar",
+        "path": "data/raw/49155",
+        "url": "https://darus.uni-stuttgart.de/api/access/datafile/49155",
+        "bytes": 49301439,
+        "sha256": "9df8410daf46d5701072fc234158b0168961de7a52da4f312c24c9dd394f3cff",
+        "publisher_checksum": {
+          "type": "MD5",
+          "value": "8bbc2727edf83a5afc726ac58f56626d"
+        },
+        "verified": true,
+        "shape_zyx": [
+          800,
+          800,
+          800
+        ],
+        "voxel_um": 4,
+        "counts": {
+          "1": 2010965,
+          "2": 31241124,
+          "3": 372457473,
+          "4": 85431588,
+          "5": 7041056,
+          "6": 7597906,
+          "7": 275114,
+          "8": 5944774
+        }
+      },
+      {
+        "filename": "subvolume_4x4x4_binned_segmented.rar",
+        "path": "data/raw/49154",
+        "url": "https://darus.uni-stuttgart.de/api/access/datafile/49154",
+        "bytes": 6819801,
+        "sha256": "1dd5d908a264fbbc35139f62c7afe05a1b12d1d462e38e1913da91864795c358",
+        "publisher_checksum": {
+          "type": "MD5",
+          "value": "0f1c6c2b79c0ff0c55a96a176515089a"
+        },
+        "verified": true,
+        "shape_zyx": [
+          400,
+          400,
+          400
+        ],
+        "voxel_um": 8,
+        "counts": {
+          "1": 313753,
+          "2": 5132787,
+          "3": 45557332,
+          "4": 11447539,
+          "5": 133575,
+          "6": 380544,
+          "7": 21500,
+          "8": 1012970
+        }
+      }
+    ],
+    "scope": "both segmented volumes of the same core plus legend, no grayscale"
+  },
+  {
+    "doi": "10.17612/Y7YD-H265",
+    "metadata": "https://digitalporousmedia.org/api/projects/system/drp.project.published.DRP-265/",
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-265/DRP-265_archive.zip",
+    "voxel_um": 2.0,
+    "shape_zyx": [
+      1200,
+      1200,
+      1200
+    ],
+    "reported_classes": [
+      "clay",
+      "quartz-feldspar",
+      "cemented calcite",
+      "other high attenuation minerals",
+      "brine",
+      "oil"
+    ],
+    "label_map": {
+      "2": "clay minerals",
+      "3": "quartz-feldspar",
+      "4": "calcite cementation",
+      "5": "other minerals",
+      "6": "brine",
+      "7": "oil"
+    },
+    "sha256": null,
+    "license": "ODC-BY 1.0",
+    "title": "Berea sandstone: X-ray micro-CT imaging of waterflooding in a water-wet and a mixed-wet sample",
+    "description": "X-ray micro-CT images of waterflooding in Berea sandstone. The datasets consists of two images:\r\n- segmented water-wet sample (Berea_Unaltered_waterflooding_segmented)\r\n- segmented mixed-wet sample (Berea_Altered_waterflooding_segmented)\r\n\r\nThe images were segmented into six phases: clay minerals; quartz-feldspar minerals; cemented calcite; others highly X-ray attenuating minerals; brine phase; oil phase. \r\n\r\nThese images have been employed to investigate the role of mineralogy in controlling rock wetting state in oil-brine systems. For additional information, please refer to Garfi et al. (2019):\r\nGarfi Gaetano, Qingyang Lin, Steffen Berg, Cédric M. John, and Sam Krevor. 2019. “Fluid Surface Coverage Showing the Controls of Rock Mineralogy on the Wetting State.” EarthArXiv. December 13. doi:10.31223/osf.io/e4tp2.",
+    "status": "download failed",
+    "error": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading",
+    "failed_url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-265/DRP-265_archive.zip",
+    "tree": "https://digitalporousmedia.org/api/projects/drp.project.published.DRP-265/tree/",
+    "reported_volumes": [
+      {
+        "filename": "Berea_Unaltered_waterflooding_segmented.am",
+        "voxel_um": 2.0,
+        "shape_zyx": [
+          1200,
+          1200,
+          1200
+        ],
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-265/Berea%20Unaltered%3A%20water-wet/Berea_Unaltered_waterflooding_segmented/Berea_Unaltered_waterflooding_segmented.am",
+        "sha256": null
+      },
+      {
+        "filename": "Berea_Altered_waterflooding_segmented.am",
+        "voxel_um": 2.0,
+        "shape_zyx": [
+          1200,
+          1200,
+          1200
+        ],
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-265/Berea%20Altered%3A%20mixed-wet/Berea_Altered_waterflooding_segmented/Berea_Altered_waterflooding_segmented.am",
+        "sha256": null
+      }
+    ],
+    "mapping_basis": "Portal metadata only; not verified against volume bytes"
+  },
+  {
+    "doi": "10.17612/SX6N-KN96",
+    "metadata": "https://digitalporousmedia.org/api/projects/system/drp.project.published.DRP-305/",
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-305/DRP-305_archive.zip",
+    "voxel_um": 1.74,
+    "shape_zyx": [
+      2200,
+      1677,
+      1677
+    ],
+    "reported_classes": [
+      "clay",
+      "quartz",
+      "feldspar",
+      "micas",
+      "other high density minerals"
+    ],
+    "label_map": {
+      "0": "pore",
+      "1": "clay (illite-dominated)",
+      "2": "quartz",
+      "3": "feldspar",
+      "4": "micas",
+      "5": "high-density minerals including pyrite"
+    },
+    "sha256": null,
+    "license": "ODC-BY 1.0",
+    "title": "Mt. Simon Sandstone with Mineral Map",
+    "description": "Mt. Simon sandstone core extracted from the Illinois Basin. The sample dimensions are 2.9mm in diameter x 3.5 mm in length with a porosity of 0.134, which was imaged using micro-CT with a resolution of 1.74 micron / voxel. QEMSCAN analysis was performed for polished thin sections, which was then registered to the 3D image to generate a detailed map of the mineral structure. Minerals aggregated into groups and labeled as clay, quartz, feldspar, micas, and other high density minerals.",
+    "status": "download failed",
+    "error": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading",
+    "failed_url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-305/DRP-305_archive.zip",
+    "tree": "https://digitalporousmedia.org/api/projects/drp.project.published.DRP-305/tree/",
+    "reported_volumes": [
+      {
+        "filename": "MtSimon_mineral.raw",
+        "voxel_um": 1.74,
+        "shape_zyx": [
+          2200,
+          1677,
+          1677
+        ],
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-305/Mt%20Simon%20sandstone/Mt%20Simon%20Data%20with%20Mineral%20Map/MtSimon_mineral.raw",
+        "sha256": null
+      }
+    ],
+    "mapping_basis": "Portal metadata only; not verified against volume bytes"
+  },
+  {
+    "doi": "10.17612/5WAP-ZM63",
+    "metadata": "https://digitalporousmedia.org/api/projects/system/drp.project.published.DRP-263/",
+    "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-263/DRP-263_archive.zip",
+    "voxel_um": 3.58,
+    "shape_zyx": null,
+    "reported_classes": null,
+    "label_map": null,
+    "sha256": null,
+    "license": "ODC-BY 1.0",
+    "title": "Pore-scale imaging of multiphase flow at steady state for a mixed-wet Bentheimer sandstone",
+    "description": "Segmented images of the imbibition process for a mixed-wet Bentheimer sandstone at different fractional flows at steady state.\r\n\r\nThe data can be loaded in Fiji (ImageJ), please download the instruction for more details.\r\n\r\nReference:\r\nLin, Q., Bijeljic, B., Berg, S., Pini, R., Blunt, M.J., Krevor, S., 2019. Minimal surfaces in porous media: Pore-scale imaging of multiphase flow in an altered-wettability Bentheimer sandstone. Phys. Rev. E 99, 063105. doi:10.1103/PhysRevE.99.063105",
+    "status": "download failed",
+    "error": "curl: (35) error:0A000126:SSL routines::unexpected eof while reading",
+    "failed_url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/archive/DRP-263/DRP-263_archive.zip",
+    "tree": "https://digitalporousmedia.org/api/projects/drp.project.published.DRP-263/tree/",
+    "reported_volumes": [
+      {
+        "filename": "fw0.02_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.02_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0.06_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.06_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0.24_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.24_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0.50_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.50_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0.80_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.80_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0.90_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0.90_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw0_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw0_seg.am",
+        "sha256": null
+      },
+      {
+        "filename": "fw1_seg.am",
+        "voxel_um": 3.58,
+        "shape_zyx": null,
+        "url": "https://web.corral.tacc.utexas.edu/digitalporousmedia/DRP-263/Mixed-wet%20Benthimer%20sandstone/Mixed-wet%20Benthimer%20sandstone/fw1_seg.am",
+        "sha256": null
+      }
+    ],
+    "mapping_basis": "Portal metadata only; not verified against volume bytes"
+  },
+  {
+    "doi": "10.5285/52b08e7f-9fba-40a1-b0b5-dda9a3c83be2",
+    "title": "Pore-Scale Dissolution by CO2 Saturated Brine in a Multi-Mineral Carbonate at Reservoir Conditions: Impact of Physical and Chemical Heterogeneity",
+    "metadata": "https://webservices.bgs.ac.uk/accessions/item/125274",
+    "url": "https://webservices.bgs.ac.uk/accessions/download/125274?fileName=segmented_images.zip",
+    "license": "Open Government Licence v2.0",
+    "acknowledgement": "Imperial College London gratefully acknowledge permission to publish and funding from the Qatar Carbonates and Carbon Storage Research Centre (QCCSRC), provided jointly by Qatar Petroleum, Shell, and Qatar Science & Technology Park. Qatar Petroleum remain copyright owner.",
+    "source_credit": "Contains data supplied by UKRI.",
+    "accession_acknowledgement": "We gratefully acknowledge permission to publish and funding from the Qatar Carbonates and Carbon Storage Research Centre (QCCSRC), provided jointly by Qatar Petroleum, Shell, and Qatar Science & Technology Park. Qatar Petroleum remain copyright owners.",
+    "voxel_um": 5.2,
+    "label_map": {
+      "0": "unassigned in data_info.txt; excluded",
+      "1": "pore",
+      "2": "dolomite",
+      "3": "calcite"
+    },
+    "archive_bytes": 1523108824,
+    "scope": "Four complete scan1 uint8 volumes of 40 time frames. Carbonate dissolution geometry only. No waterflood truth.",
+    "files": [
+      {
+        "member": "AH_seg/scan1_uint8_914_905_834.raw",
+        "shape_zyx": [
+          834,
+          905,
+          914
+        ],
+        "bytes": 689859780,
+        "path": "data/raw/bgs-125274/AH_seg-scan1_uint8_914_905_834.raw",
+        "sha256": "0006c4f5c772659a77dcbd2a9abe50724a32b6731c11a16b4f890cbb3f5f2bed",
+        "zip_crc32": "90721919",
+        "counts": {
+          "0": 155764512,
+          "1": 60298085,
+          "2": 418988730,
+          "3": 54808453
+        }
+      },
+      {
+        "member": "AL_seg/scan1_uint8_909_910_831.raw",
+        "shape_zyx": [
+          831,
+          910,
+          909
+        ],
+        "bytes": 687394890,
+        "path": "data/raw/bgs-125274/AL_seg-scan1_uint8_909_910_831.raw",
+        "sha256": "655c730d5c61650eeb44a394badcbe4301be2588f8fd059097a02c9b6b41d806",
+        "zip_crc32": "d24fece0",
+        "counts": {
+          "0": 162989768,
+          "1": 51714317,
+          "2": 427207890,
+          "3": 45482915
+        }
+      },
+      {
+        "member": "BH_Seg/scan1_uint8_926_916_799.raw",
+        "shape_zyx": [
+          799,
+          916,
+          926
+        ],
+        "bytes": 677724584,
+        "path": "data/raw/bgs-125274/BH_Seg-scan1_uint8_926_916_799.raw",
+        "sha256": "ad0acedab1a61110ab17ee7f3fd446546c9526d1344dfd49191a5b59e43560e2",
+        "zip_crc32": "64bae85c",
+        "counts": {
+          "0": 158736531,
+          "1": 41765306,
+          "2": 439230350,
+          "3": 37992397
+        }
+      },
+      {
+        "member": "BL_seg/scan1_uint8_926_925_854.raw",
+        "shape_zyx": [
+          854,
+          925,
+          926
+        ],
+        "bytes": 731493700,
+        "path": "data/raw/bgs-125274/BL_seg-scan1_uint8_926_925_854.raw",
+        "sha256": "bba9681b1ada408dc6e98ea883ad356ed9cca366d0ca5e84034b124696c33d95",
+        "zip_crc32": "7f69ccf5",
+        "counts": {
+          "0": 169754704,
+          "1": 44650942,
+          "2": 447584721,
+          "3": 69503333
+        }
+      }
+    ]
+  }
+]
